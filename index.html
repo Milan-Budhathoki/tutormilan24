@@ -1,0 +1,767 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milan Budhathoki | Professional Home Tutor CV</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f5f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+/* HEADER */
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 25px;
+    border-bottom: 3px solid #183b63;
+}
+
+.header img {
+    width: 150px;
+    height: 165px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 7px;
+    border: 3px solid #e1e8f0;
+}
+
+.header-info h1 {
+    color: #183b63;
+    font-size: 29px;
+    letter-spacing: 1px;
+}
+
+.header-info h3 {
+    color: #168c9a;
+    font-size: 14px;
+    margin: 5px 0 12px;
+}
+
+.header-info p {
+    font-size: 13px;
+    margin: 4px 0;
+    overflow-wrap: anywhere;
+}
+
+/* CV SECTIONS */
+
+.section {
+    margin-top: 25px;
+}
+
+.section h2 {
+    color: #183b63;
+    font-size: 17px;
+    border-bottom: 2px solid #e0e6ed;
+    padding-bottom: 7px;
+    margin-bottom: 13px;
+}
+
+.section p {
+    font-size: 14px;
+    color: #505b68;
+    text-align: justify;
+}
+
+.section ul {
+    padding-left: 22px;
+}
+
+.section li {
+    font-size: 14px;
+    color: #505b68;
+    margin-bottom: 5px;
+}
+
+.education-box {
+    padding: 13px 16px;
+    background: #f5f8fb;
+    border-left: 4px solid #168c9a;
+    margin-bottom: 13px;
+}
+
+.education-box h3 {
+    font-size: 14px;
+    color: #183b63;
+}
+
+.education-box p {
+    font-size: 13px;
+}
+
+/* INQUIRY FORM */
+
+.form-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-heading h2 {
+    color: #183b63;
+    font-size: 25px;
+}
+
+.form-heading p {
+    color: #687482;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #34465b;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5df;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #168c9a;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    background: #183b63;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.submit-btn:hover {
+    background: #168c9a;
+}
+
+.submit-btn:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+#formStatus {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    color: #9f3d69;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 600px) {
+
+    .container,
+    .form-container {
+        margin: 12px;
+        padding: 20px;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-info h1 {
+        font-size: 24px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+/* PRINT CV */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    body {
+        background: white;
+    }
+
+    .container {
+        box-shadow: none;
+        margin: 0;
+        padding: 15px;
+    }
+
+    .form-container {
+        display: none;
+    }
+
+    .section,
+    .education-box {
+        break-inside: avoid;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================================== -->
+<!-- MILAN BUDHATHOKI PROFESSIONAL CV -->
+<!-- ================================== -->
+
+<div class="container">
+
+    <div class="header">
+
+        <img src="myphoto.jpg" alt="Milan Budhathoki">
+
+        <div class="header-info">
+
+            <h1>MILAN BUDHATHOKI</h1>
+
+            <h3>
+                PRIVATE TUTOR | COMPUTER ENGINEERING STUDENT
+            </h3>
+
+            <p><strong>Phone:</strong> +977 9842411541</p>
+
+            <p>
+                <strong>Email:</strong>
+                budhathokimilan95@gmail.com
+            </p>
+
+            <p><strong>Location:</strong> Lalitpur, Nepal</p>
+
+        </div>
+
+    </div>
+
+    <!-- CAREER OBJECTIVE -->
+
+    <div class="section">
+
+        <h2>Career Objective</h2>
+
+        <p>
+            Motivated and responsible student currently pursuing a
+            Bachelor's degree in Computer Engineering, with previous
+            experience as a tutor. Seeking a Home Tutor position where
+            I can utilize my teaching abilities, communication skills,
+            and academic knowledge to help students understand concepts,
+            improve their academic performance, and build confidence
+            in learning.
+        </p>
+
+    </div>
+
+    <!-- EDUCATION -->
+
+    <div class="section">
+
+        <h2>Educational Qualifications</h2>
+
+        <div class="education-box">
+
+            <h3>Bachelor's Degree in Computer Engineering</h3>
+
+            <p>Himalaya College of Engineering, Chyasal</p>
+
+            <p><strong>Status:</strong> Currently Pursuing</p>
+
+        </div>
+
+        <div class="education-box">
+
+            <h3>Higher Secondary Education (+2 Science)</h3>
+
+            <p>Padmodaya College, Ghorahi</p>
+
+            <p><strong>Result:</strong> Completed | GPA: 3.00</p>
+
+        </div>
+
+    </div>
+
+    <!-- WORK EXPERIENCE -->
+
+    <div class="section">
+
+        <h2>Work Experience</h2>
+
+        <h3 style="color:#183b63;font-size:15px;">
+            Private Tutor
+        </h3>
+
+        <ul>
+
+            <li>
+                Previously worked as a tutor, providing academic
+                guidance to students.
+            </li>
+
+            <li>
+                Helped students understand lessons and improve
+                their learning.
+            </li>
+
+            <li>
+                Supported students with homework, assignments,
+                and exam preparation.
+            </li>
+
+            <li>
+                Maintained a supportive and encouraging
+                learning environment.
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- KEY SKILLS -->
+
+    <div class="section">
+
+        <h2>Key Skills</h2>
+
+        <ul>
+
+            <li>Teaching and tutoring</li>
+
+            <li>Student guidance and academic support</li>
+
+            <li>Communication and interpersonal skills</li>
+
+            <li>Computer fundamentals and related skills</li>
+
+            <li>Problem-solving and logical thinking</li>
+
+            <li>Time management and responsibility</li>
+
+            <li>Patience and adaptability</li>
+
+        </ul>
+
+    </div>
+
+    <!-- PERSONAL STRENGTHS -->
+
+    <div class="section">
+
+        <h2>Personal Strengths</h2>
+
+        <ul>
+
+            <li>Responsible and dedicated</li>
+
+            <li>Patient and friendly with students</li>
+
+            <li>Willingness to learn and improve</li>
+
+            <li>Positive attitude towards teaching</li>
+
+            <li>Ability to explain concepts clearly</li>
+
+        </ul>
+
+    </div>
+
+    <!-- LANGUAGES -->
+
+    <div class="section">
+
+        <h2>Languages</h2>
+
+        <p>Nepali | English</p>
+
+    </div>
+
+    <!-- DECLARATION -->
+
+    <div class="section">
+
+        <h2>Declaration</h2>
+
+        <p>
+            I hereby declare that the information provided above
+            is true and correct to the best of my knowledge and belief.
+        </p>
+
+        <p style="margin-top:15px;">
+            <strong>Milan Budhathoki</strong>
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- ================================== -->
+<!-- PARENT / STUDENT INQUIRY FORM -->
+<!-- ================================== -->
+
+<div class="form-container">
+
+    <div class="form-heading">
+
+        <h2>Parent / Student Inquiry Form</h2>
+
+        <p>
+            Looking for a private home tutor?
+            Fill out the form below to get in touch.
+        </p>
+
+    </div>
+
+    <form
+        id="inquiryForm"
+        action="PASTE_YOUR_GOOGLE_SCRIPT_WEB_APP_URL_HERE"
+        method="POST"
+        target="submissionFrame"
+    >
+
+        <!-- PARENT DETAILS -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>Parent / Guardian Name *</label>
+
+                <input
+                    type="text"
+                    name="parent"
+                    placeholder="Enter full name"
+                    maxlength="100"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Contact Number *</label>
+
+                <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Enter phone number"
+                    maxlength="30"
+                    required
+                >
+
+            </div>
+
+        </div>
+
+        <!-- STUDENT DETAILS -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>Student Name *</label>
+
+                <input
+                    type="text"
+                    name="student"
+                    placeholder="Enter student's name"
+                    maxlength="100"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Student's Class / Grade *</label>
+
+                <select name="grade" required>
+
+                    <option value="">Select Class</option>
+                    <option>Nursery</option>
+                    <option>Class 1</option>
+                    <option>Class 2</option>
+                    <option>Class 3</option>
+                    <option>Class 4</option>
+                    <option>Class 5</option>
+                    <option>Class 6</option>
+                    <option>Class 7</option>
+                    <option>Class 8</option>
+                    <option>Class 9</option>
+                    <option>Class 10</option>
+                    <option>Class 11</option>
+                    <option>Class 12</option>
+                    <option>Other</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- SUBJECTS -->
+
+        <div class="form-group">
+
+            <label>Subjects Required *</label>
+
+            <input
+                type="text"
+                name="subjects"
+                placeholder="e.g. Mathematics, Science, English"
+                maxlength="300"
+                required
+            >
+
+        </div>
+
+        <!-- ADDRESS -->
+
+        <div class="form-group">
+
+            <label>Home Address / Location *</label>
+
+            <input
+                type="text"
+                name="address"
+                placeholder="Enter your location in Lalitpur"
+                maxlength="300"
+                required
+            >
+
+        </div>
+
+        <!-- SCHEDULE -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>Preferred Tuition Time</label>
+
+                <select name="time">
+
+                    <option value="">Select Time</option>
+                    <option>Morning</option>
+                    <option>Afternoon</option>
+                    <option>Evening</option>
+                    <option>Flexible</option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Tuition Type</label>
+
+                <select name="type">
+
+                    <option value="">Select Type</option>
+                    <option>Home Tuition</option>
+                    <option>Online Tuition</option>
+                    <option>Either</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- ADDITIONAL MESSAGE -->
+
+        <div class="form-group">
+
+            <label>Additional Message</label>
+
+            <textarea
+                name="message"
+                maxlength="2000"
+                placeholder="Write any additional requirements or questions..."
+            ></textarea>
+
+        </div>
+
+        <!-- SUBMIT BUTTON -->
+
+        <button
+            type="submit"
+            class="submit-btn"
+            id="submitButton"
+        >
+            Submit Tuition Inquiry
+        </button>
+
+        <p id="formStatus" role="status" aria-live="polite"></p>
+
+    </form>
+
+    <iframe
+        name="submissionFrame"
+        id="submissionFrame"
+        title="Form submission"
+        style="display:none"
+    ></iframe>
+
+    <!-- CONTACT FOOTER -->
+
+    <div class="footer">
+
+        <p><strong>Milan Budhathoki</strong></p>
+
+        <p>Private Tutor | Lalitpur, Nepal</p>
+
+        <p>Phone: +977 9842411541</p>
+
+        <p>Email: budhathokimilan95@gmail.com</p>
+
+        <p style="margin-top:10px;">
+            Thank you for considering me as your child's tutor.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- ================================== -->
+<!-- FORM SUBMISSION SCRIPT -->
+<!-- ================================== -->
+
+<script>
+
+const form = document.getElementById("inquiryForm");
+
+const button = document.getElementById("submitButton");
+
+const status = document.getElementById("formStatus");
+
+let sending = false;
+
+form.addEventListener("submit", function(event) {
+
+    if (sending) {
+        event.preventDefault();
+        return;
+    }
+
+    sending = true;
+
+    button.disabled = true;
+
+    button.textContent = "Sending Inquiry...";
+
+    status.style.color = "#183b63";
+
+    status.textContent =
+        "Please wait while your inquiry is being submitted.";
+
+});
+
+window.addEventListener("message", function(event) {
+
+    if (!event.data ||
+        event.data.type !== "milanInquiry") {
+        return;
+    }
+
+    sending = false;
+
+    button.disabled = false;
+
+    button.textContent = "Submit Tuition Inquiry";
+
+    if (event.data.status === "success") {
+
+        status.style.color = "green";
+
+        status.textContent =
+            "Thank you! Your inquiry has been sent successfully.";
+
+        form.reset();
+
+    } else {
+
+        status.style.color = "red";
+
+        status.textContent =
+            "Submission failed. Please contact Milan directly.";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
